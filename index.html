@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Para ti</title>
+<title>Las 100 razones por las que vale la pena intentarlo de nuevo</title>
 
 <style>
 body{
@@ -14,18 +14,21 @@ body{
     text-align:center;
 }
 
-/* Inicio */
 #inicio{
     height:100vh;
     display:flex;
     flex-direction:column;
     justify-content:center;
     align-items:center;
+    padding:20px;
 }
 
 #contenido{ display:none; }
 
-h1{ margin-top:20px; }
+h1{
+    font-size:22px;
+    padding:0 15px;
+}
 
 button{
     padding:14px 24px;
@@ -33,7 +36,6 @@ button{
     border-radius:10px;
     background:#ff4d6d;
     color:white;
-    font-size:16px;
 }
 
 .card{
@@ -50,6 +52,12 @@ button{
     margin-top:10px;
 }
 
+.sub{
+    color:#ff4d6d;
+    font-size:14px;
+    margin-top:-10px;
+}
+
 .final{
     display:none;
     padding:30px;
@@ -60,17 +68,16 @@ button{
 
 <body>
 
-<!-- Pantalla inicial -->
 <div id="inicio">
-    <h2>Esto es para ti… Esfany</h2>
-    <p>Ábrelo solo si quieres saber lo que siento.</p>
+    <h2>Estefany… esto es para ti</h2>
+    <p>Son cosas que no supe decirte en su momento.<br>
+    Si decides verlo, es desde lo más real de mí.</p>
     <button onclick="entrar()">Entrar</button>
 </div>
 
-<!-- Contenido -->
 <div id="contenido">
-    <h1>Lo que entendí después de perderte</h1>
-    <p style="color:#aaa">Para ti, Estefany</p>
+    <h1>Las 100 razones por las que vale la pena intentarlo de nuevo</h1>
+    <p class="sub">Para ti, Estefany… colachooon</p>
 
     <div class="counter" id="contador">1 / 100</div>
     <div class="card" id="card"></div>
@@ -80,21 +87,11 @@ button{
     <div class="final" id="final">
         <p>
         Estefany…<br><br>
-
-        No hice esto para presionarte ni para forzarte a volver.<br>
-        Lo hice porque necesitaba ser honesto contigo y conmigo.<br><br>
-
-        Entendí muchas cosas desde que te fuiste…<br>
-        cosas que antes no veía, errores que no supe corregir a tiempo.<br><br>
-
-        No sé si esto cambie algo, y está bien si no…<br>
-        pero si alguna vez dudas de lo que fuiste para mí,<br>
-        quiero que sepas que fuiste algo real.<br><br>
-
-        Se que lo nuestro va a continuar Colachoon!!!…<br>
-        TE AMOOO.<br><br>
-
-        De corazón.
+        No hice esto para presionarte.<br>
+        Solo para ser honesto con lo que siento.<br><br>
+        Si esto no cambia nada, lo entiendo.<br>
+        Pero fuiste algo real para mí.<br><br>
+        Gracias por todo.
         </p>
     </div>
 </div>
@@ -102,106 +99,104 @@ button{
 <script>
 
 const razones = [
-"1. Porque aún te amo, incluso cuando intento convencerme de lo contrario.
-2. Porque no dejo de pensar en ti, ni un solo día se siente libre de tu recuerdo.
-3. Porque sigo creyendo en nosotros, en lo que fuimos y en lo que aún podríamos ser.
-4. Porque siento que merecemos otra oportunidad, una más consciente, más madura.
-5. Porque lo bueno que vivimos nunca se olvida, se queda tatuado en el alma.
-6. Porque los errores también enseñan, y yo aprendí demasiado de los míos.
-7. Porque quiero cambiar, no solo por ti, sino por lo que éramos juntos.
-8. Porque entendí en qué fallé, y eso me pesa más de lo que imaginas.
-9. Porque sin ti, nada se siente igual, todo perdió un poco de sentido.
-10. Porque tu ausencia pesa más de lo que puedo cargar algunos días.
-11. Porque quiero enmendar lo que rompí, aunque sé que no es fácil.
-12. Porque cada momento contigo fue real, sincero, sin máscaras.
-13. Porque te extraño con una intensidad que no puedo ocultar.
-14. Porque lo que sentí y sigo sintiendo por ti nunca fue mentira.
-15. Porque lo nuestro fue auténtico, y eso no se borra.
-16. Porque me importas más de lo que alguna vez te supe demostrar.
-17. Porque no quiero que nuestra historia termine de esta forma.
-18. Porque siento que nos debemos un nuevo comienzo, uno mejor.
-19. Porque tus ojos siguen viviendo en mis recuerdos más bonitos.
-20. Porque sin buscarte, apareces en todo lo que me rodea.
-21. Porque hay cosas de mí que solo tú conoces de verdad.
-22. Porque nadie me ha mirado como tú lo hacías.
-23. Porque aún te encuentro en cada canción que habla de amor.
-24. Porque me haces falta, aunque trate de hacerme el fuerte.
-25. Porque lo nuestro fue único, y no creo encontrar algo igual.
-26. Porque ahora sé cuidar lo que amo, aunque haya aprendido tarde.
-27. Porque aún siento que hay historia por escribir contigo.
-28. Porque mereces una mejor versión de mí.
-29. Porque no quiero imaginar mi vida sin ti.
-30. Porque los recuerdos son más fuertes que las heridas.
-31. Porque nadie va a ocupar tu lugar en mi vida.
-32. Porque no fuiste solo una persona, fuiste mi hogar.
-33. Porque sigo creyendo en lo que fuimos.
-34. Porque contigo sentí una paz que no he vuelto a encontrar.
-35. Porque tu voz tenía el poder de calmar todo en mí.
-36. Porque no quiero rendirme tan fácil contigo.
-37. Porque amar también es luchar, incluso cuando duele.
-38. Porque todo de ti sigue viviendo dentro de mí.
-39. Porque no hay momento del día en que no te piense.
-40. Porque quiero demostrártelo con hechos, no solo palabras.
-41. Porque quiero cumplir lo que antes no supe sostener.
-42. Porque siento que no todo está perdido.
-43. Porque si hay amor, aún hay esperanza.
-44. Porque entendí que el amor vale más que el orgullo.
-45. Porque fui feliz contigo, de verdad.
-46. Porque merecíamos una mejor historia.
-47. Porque me gustaría saber qué pasaría si nos eligiéramos otra vez.
-48. Porque me ilusiona pensar en ti, aunque duela.
-49. Porque el tiempo me hizo entender muchas cosas.
-50. Porque esta vez no quiero soltarte.
-51. Porque me inspiras a ser una mejor persona.
-52. Porque contigo aprendí lo que es amar de verdad.
-53. Porque no quiero buscar en otros lo que ya encontré en ti.
-54. Porque me arrepiento de no haber cambiado a tiempo.
-55. Porque nunca quise hacerte daño.
-56. Porque me duele haberte lastimado.
-57. Porque mereces escuchar todo lo que no te dije.
-58. Porque tu risa sigue viva en mi memoria.
-59. Porque fuiste mi paz en medio del caos.
-60. Porque no creo encontrar un “nosotros” igual.
-61. Porque sigo creyendo que podríamos lograrlo.
-62. Porque te pienso incluso cuando intento no hacerlo.
-63. Porque siento que nuestra historia no ha terminado del todo.
-64. Porque mereces saber cuánto vales para mí.
-65. Porque me haces falta en todos los sentidos.
-66. Porque quisiera abrazarte sin culpa ni distancia.
-67. Porque los buenos amores no se olvidan.
-68. Porque aún te veo en mi futuro.
-69. Porque, a pesar de todo, sigues presente en mí.
-70. Porque contigo entendí lo profundo del amor.
-71. Porque sin ti, mis días se sienten vacíos.
-72. Porque aún tengo muchas cosas que decirte.
-73. Porque te sigo eligiendo, incluso ahora.
-74. Porque merecemos algo mejor que este final.
-75. Porque me haces temblar el alma.
-76. Porque sueño contigo más de lo que quisiera admitir.
-77. Porque no todo fueron problemas, también hubo amor real.
-78. Porque mi vida se siente incompleta sin ti.
-79. Porque lo bonito que vivimos también cuenta.
-80. Porque los errores no definen todo lo que somos.
-81. Porque lo nuestro merece lucha, no rendición.
-82. Porque quiero recuperar lo que perdimos.
-83. Porque me duele este adiós.
-84. Porque prefiero intentar y fallar que quedarme con la duda.
-85. Porque aún tengo esperanza.
-86. Porque fuiste hogar, luz y amor para mí.
-87. Porque sigo queriendo saber de ti.
-88. Porque amo tu forma de ser.
-89. Porque aún hay amor dentro de mí para ti.
-90. Porque quiero pedirte perdón de verdad.
-91. Porque te extraño con el alma.
-92. Porque cada día sin ti me recuerda lo que fuimos.
-93. Porque quisiera sanar contigo, no lejos de ti.
-94. Porque vales cada intento.
-95. Porque no quiero más finales contigo.
-96. Porque contigo todo tenía sentido.
-97. Porque el corazón no olvida lo que fue verdadero.
-98. Porque el amor que siento sigue aquí.
-99. Porque creo en ti, en mí y en lo que podríamos ser.
-100. Porque, aunque falle, lo más sincero que puedo decirte es que nunca quise soltarte… y perdón por todo.
+"Porque aún te amo.",
+"Porque no dejo de pensar en ti.",
+"Porque sigues siendo importante para mí.",
+"Porque lo nuestro fue real.",
+"Porque aprendí de mis errores.",
+"Porque cambiaría muchas cosas.",
+"Porque entendí en qué fallé.",
+"Porque sin ti nada es igual.",
+"Porque tu ausencia pesa.",
+"Porque te extraño.",
+"Estefany… esto es sincero.",
+"Porque quiero enmendar lo que rompí.",
+"Porque cada momento fue real.",
+"Porque nunca fue mentira.",
+"Porque me importas más de lo que supe demostrar.",
+"Porque no quiero que termine así.",
+"Porque nos debíamos algo mejor.",
+"Porque sigues en todo.",
+"Porque hay cosas que solo tú sabes.",
+"Porque nadie me miró igual.",
+"Porque te encuentro en canciones.",
+"Porque me haces falta.",
+"Porque fue único.",
+"Porque ahora sé cuidar.",
+"Porque aún hay historia.",
+"Porque mereces lo mejor.",
+"Porque no quiero estar sin ti.",
+"Porque los recuerdos pesan.",
+"Porque nadie ocupará tu lugar.",
+"Porque fuiste hogar.",
+"Porque sigo creyendo en lo que fuimos.",
+"Porque contigo sentí paz.",
+"Porque tu voz calmaba todo.",
+"Porque no quiero rendirme tan fácil.",
+"Porque amar también es luchar.",
+"Porque sigues en mí.",
+"Porque te pienso siempre.",
+"Porque quiero demostrarlo.",
+"Porque quiero hacerlo bien.",
+"Porque no todo está perdido.",
+"Porque aún hay esperanza.",
+"Porque el amor vale más que el orgullo.",
+"Porque fui feliz contigo.",
+"Porque merecíamos más.",
+"Porque me ilusiona pensarte.",
+"Porque entendí tarde.",
+"Porque no quiero soltarte.",
+"Porque me inspiras a ser mejor.",
+"Porque aprendí a amar contigo.",
+"Porque no quiero buscar en alguien más.",
+"Porque me arrepiento.",
+"Porque nunca quise dañarte.",
+"Porque me duele.",
+"Porque mereces saber esto.",
+"Porque tu risa vive en mí.",
+"Porque fuiste mi paz.",
+"Porque no habrá otro igual.",
+"Porque creo que podríamos.",
+"Porque te pienso sin querer.",
+"Porque siento que no terminó del todo.",
+"Porque vales mucho para mí.",
+"Porque me haces falta.",
+"Porque quiero abrazarte.",
+"Porque no se olvida algo así.",
+"Porque te veo en mi futuro.",
+"Porque sigues presente.",
+"Porque contigo entendí el amor.",
+"Porque sin ti es distinto.",
+"Porque tengo cosas que decirte.",
+"Porque te sigo eligiendo.",
+"Porque merecemos algo mejor.",
+"Porque me haces sentir.",
+"Porque sueño contigo.",
+"Porque no todo fue malo.",
+"Porque mi vida cambió contigo.",
+"Porque lo bonito también cuenta.",
+"Porque los errores no definen todo.",
+"Porque vale la pena luchar.",
+"Porque quiero recuperar lo que fuimos.",
+"Porque me duele el adiós.",
+"Porque prefiero intentarlo.",
+"Porque aún tengo esperanza.",
+"Porque fuiste luz en mi vida.",
+"Porque quiero saber de ti.",
+"Porque amo tu forma de ser.",
+"Porque aún hay amor.",
+"Porque quiero pedir perdón.",
+"Porque te extraño con todo.",
+"Porque cada día sin ti pesa.",
+"Porque quiero sanar.",
+"Porque vales cada intento.",
+"Porque no quiero finales contigo.",
+"Porque contigo todo tenía sentido.",
+"Porque el corazón no olvida.",
+"Porque lo verdadero permanece.",
+"Porque el amor sigue aquí.",
+"Porque creo en nosotros.",
+"Porque nunca quise soltarte."
 ];
 
 let index = 0;
